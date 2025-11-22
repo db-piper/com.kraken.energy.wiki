@@ -16,3 +16,8 @@ There is one driver class called _Metering Devices_.  It uses a simple image of 
 <p><img src="https://github.com/user-attachments/assets/239c3580-794b-453b-bca6-18cd0c265625" width=50 height=50></p>
 
 All Homey Devices in the App are created and controlled by this driver class.
+
+## Relationship Between Octopus and Kraken
+Octopus is the energy brand that supplies energy to its customers using the tariffs associated with the customers' accounts. Kraken is the technology that Octopus has created and uses to administer all aspects of its energy supply business. Kraken is becoming increasingly independent of Octopus - it supplies the technology to other energy companies in the UK, Europe and more widely. There are signs that Kraken may be spun-out of Octopus as a separate business.
+
+For the time-being this App supports Octopus customers to access their energy account data using the Kraken Technology.
