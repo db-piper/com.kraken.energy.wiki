@@ -1,1 +1,1 @@
-Devices are created by choosing _Add Device_ and choosing Kraken Energy from the list of apps. 
+Devices are created by choosing _Add Device_ and choosing Kraken Energy from the list of apps. <img width="145" height="65" alt="Image" src="https://github.com/user-attachments/assets/a121d5e9-b0e4-49b9-ae24-11b17938e23a" />
