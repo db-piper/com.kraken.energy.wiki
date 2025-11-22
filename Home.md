@@ -7,4 +7,4 @@ The **Kraken Energy** app for Homey Pro gives access to Octopus Energy account d
 There is one driver class called _Metering Devices_.  It uses a simple image of the Octopus Home Mini as its image:
 <p><img src="https://github.com/user-attachments/assets/239c3580-794b-453b-bca6-18cd0c265625" width=50 height=50></p>
 
-All Homey Devices are created and controlled by this driver class.
+All Homey Devices in the App are created and controlled by this driver class.
