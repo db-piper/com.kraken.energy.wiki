@@ -17,7 +17,7 @@ To access your Octopus Account data in Kraken, the App needs to know your _Accou
 ### Account Authorization Page
 <img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/a9b5f3db-7692-414a-a279-64680f84f179" />
 
-The Account Authorization page gives clues to the format of both pieces of data. The _Account Number_ is 10 characters long in the form A&#8209;9A999999. The API key is 32 characters long and normally starts _sk_live__
+The Account Authorization page gives clues to the format of both pieces of data. The _Account Number_ is 10 characters long in the form _A&#8209;9A999999_. The API key is 32 characters long and normally starts _sk_live__
 
 If the credentials that you provide are accepted you will be presented with a set of device icons for the devices that are available to you.
 
