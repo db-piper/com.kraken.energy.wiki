@@ -7,8 +7,9 @@ The **Kraken Energy** app for Homey Pro gives access to Octopus Energy account d
 ## Prerequisites
 To use the **Kraken Energy** app you must:
 1. Have an Octopus Account
-2. Have obtained an API Key to give access to your Kraken Data (available [here](https://octopus.energy/dashboard/new/accounts/personal-details/api-access))
-3. Have an installed and functioning Octopus Home Mini device
+2. Have an installed and functioning Octopus Home Mini device
+3. Know the Octopus Account Number
+4. Have obtained an API Key to give access to your Kraken Data (available [here](https://octopus.energy/dashboard/new/accounts/personal-details/api-access))
 
 ## Homey Driver
 There is one driver class called _Metering Devices_.  It uses a simple image of the Octopus Home Mini as its image:
