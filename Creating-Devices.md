@@ -28,4 +28,7 @@ Only devices that fit with the data in your account will be presented for creati
 If you also have an export tariff associated with your account, you will be offered an _Export Tariff_ device. Intelligent Tariff users will be offered _Smart Energy Devices_ - one for each Smart Device configured on the Octopus account.
 
 ## Confirming Device Creation
-By default all available devices are pre-selected. Pressing _Confirm_ will create the devices that you have selected. The devices will be immediately visible on the _Devices_ page of the Homey App or Web App. Initially the capability values will all be _null_ (shown as a dash). The app refreshes the data from Kraken on a one minute timed loop. One minute after creation, the capabilities of the devices should be populated with data from your account and live consumption data from your _Octopus Home Mini_.
+By default all available devices are pre-selected. Pressing _Confirm_ will create the devices that you have selected. 
+
+### Viewing Your Devices
+The devices will be immediately visible on the _Devices_ page of the Homey App or Web App. Initially the capability values will all be _null_ (shown as a dash). The app refreshes the data from Kraken on a one minute timed loop. One minute after creation, the capabilities of the devices should be populated with data from your account and live consumption data from your _Octopus Home Mini_.
