@@ -8,6 +8,10 @@ Right click on any of your Kraken Energy app devices and choose the _Repair_ opt
 
 <img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/a9b5f3db-7692-414a-a279-64680f84f179" />
 
-You need to specify both your Account Reference and API Key, then press _Log In_. One minute later you should see the data in your Homey Devices begin to refresh. A good capability to observe is "Slot Ave. Power" (the title may be "Day Ave. Power", depending on your tariff type). This changes very frequently. By hovering over (web app), or touching the capability (mobile app), the title will change to the time that has elapsed since the data in the capability was last updated.
+You need to specify both your _Account Reference_ and _API Key_, then press _Log In_. One minute later you should see the data in your Homey Devices begin to refresh.
+
+## Confirming the Re-Pair
+
+A good capability to observe is "Slot Ave. Power" (the title may be "Day Ave. Power", depending on your tariff type). This changes very frequently. By hovering over (web app), or touching the capability (mobile app), the title will change to the time that has elapsed since the data in the capability was last updated.
 
 
