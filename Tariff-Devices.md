@@ -31,3 +31,5 @@ Pricing quadrants are a mechanism to allow price comparisons between different T
 Track energy being generated (exported) and revenue being earned.
 
 ### Simple Tariffs
+
+Export Tariffs are normally simple tariffs that adhere to a single price throughout the day. The concept of Tariff Slots is not relevant to this type of tariff. The view of the Tariff Device is simplified as a result.
