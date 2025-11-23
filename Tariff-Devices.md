@@ -28,5 +28,5 @@ Pricing quadrants are a mechanism to allow price comparisons between different T
 
 ## Export Tariffs
 
-Track energy being exported and revenue being earned.
+Track energy being generated (exported) and revenue being earned.
 
