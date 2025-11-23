@@ -1,4 +1,4 @@
-# The Tariff Device
+# The Tariff Devices
 
 The _Tariff Device_ tracks the live consumption data reported by the _Octopus Home Mini_ via _Kraken_. It calculates the _value_ of the energy tracked using pricing data for the _Tariff_. Each Tariff relates to a _Product_. Tariffs and Products are both identified by a unique code.
 
