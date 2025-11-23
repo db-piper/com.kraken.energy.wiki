@@ -16,7 +16,7 @@ The _Tariff Device_ will change its appearance depending on the type of tariff r
 
 Track the energy being consumed (imported) and its cost.
 
-### Complex Import Tariffs
+### Complex Tariffs
 
 Many import tariffs are examples of more complex tariffs. The image shows a Tariff Device set up for the Cosy Octopus product - this is a relatively complex tariff that is fixed for a year. Cosy Octopus charges three different charge rates. The day is divided up into 7 _Tariff Slots_; each Tariff Slot is allocated to one of the charge rates. Charge rates vary according the details of the Tariff - fixed tariffs change once a year; variable tariffs in-line with the Ofgem Price Cap. The pattern of slots and which charge rate is assigned to which slot changes very infrequently. 
 
@@ -30,3 +30,4 @@ Pricing quadrants are a mechanism to allow price comparisons between different T
 
 Track energy being generated (exported) and revenue being earned.
 
+### Simple Tariffs
