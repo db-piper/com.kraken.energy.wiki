@@ -19,3 +19,7 @@ Track the energy being consumed (imported) and its cost.
 The image shows a Tariff Device set up for the Cosy Octopus product - the tariff is fixed for a year. Cosy Octopus charges three different charge rates. The day is divided up into 7 _Tariff Slots_; each Tariff Slot is allocated to one of the charge rates. Charge rates vary according the details of the Tariff - fixed tariffs change once a year; variable tariffs in-line with the Ofgem Price Cap. The pattern of slots and which charge rate is assigned to which slot changes very infrequently. 
 
 <img width="500" height="520" alt="image" src="https://github.com/user-attachments/assets/d1e549ed-683b-4897-8fc9-3071d8da79d4" />
+
+### Pricing Quadrants
+
+Pricing quadrants are a mechanism to allow price comparisons between different Tariff Slots. The band between the lowest and highest price is divided into 4 equal parts and each Slot Price is numbered according to the quadrant in which it lies. Cheapest prices are in quadrant zero and the most expensive to quadrant three. Using flows, you can automate actions depending on the current quadrant.
