@@ -26,6 +26,8 @@ Many import tariffs are examples of more complex tariffs. The image shows a Tari
 
 Pricing quadrants are a mechanism to allow price comparisons between different Tariff Slots. The band between the lowest and highest price is divided into 4 equal parts and each Slot Price is numbered according to the quadrant in which it lies. Cheapest prices are in quadrant zero and the most expensive to quadrant three. Using flows, you can automate actions depending on the current quadrant.
 
+In the example image, the next slot's price quadrant is lower than that of the current slot. It would be beneficial to have Homey flows that trigger activity during the next slot rather than the current slot.
+
 ## Export Tariffs
 
 Track energy being generated (exported) and revenue being earned.
