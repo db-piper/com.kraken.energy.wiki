@@ -18,4 +18,4 @@ Track the energy being consumed (imported) and its cost.
 
 The image shows a Tariff Device set up for the Cosy Octopus product - the tariff is fixed for a year. Cosy Octopus charges three different charge rates. The day is divided up into 7 _Tariff Slots_; each Tariff Slot is allocated to one of the charge rates. Charge rates vary according the details of the Tariff - fixed tariffs change once a year; variable tariffs in-line with the Ofgem Price Cap. The pattern of slots and which charge rate is assigned to which slot changes very infrequently. 
 
-<img width="490" height="520" alt="image" src="https://github.com/user-attachments/assets/da40169f-3085-4416-86e8-047dea0741e6" />
+<img width="500" height="520" alt="image" src="https://github.com/user-attachments/assets/d1e549ed-683b-4897-8fc9-3071d8da79d4" />
