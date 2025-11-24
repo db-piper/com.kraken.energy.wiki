@@ -3,9 +3,8 @@
 Devices are created by choosing _Add Device_ and choosing Kraken Energy from the list of apps. 
 <p><img width="145" height="65" alt="Image" src="https://github.com/user-attachments/assets/a121d5e9-b0e4-49b9-ae24-11b17938e23a" /></p>.
 
-The Driver selection page is presented. There is only one driver - Metering Device. Selecting this driver presents the Driver confirmation page:
-<p><img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/c67af13e-75c6-45cd-b0e1-6a68d7549ad1" /></p>
-
+The Driver selection page is presented. There is only one driver - Kraken Devices. Selecting this driver presents the Driver confirmation page:
+<p><img width="150" height="295" alt="image" src="https://github.com/user-attachments/assets/6f029943-e952-4145-80a7-f02e721584f6" /></p>
 
 Pressing **Connect** will present the _Account Authorization_ page.
 
