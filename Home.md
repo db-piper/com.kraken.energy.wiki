@@ -12,7 +12,7 @@ To use the **Kraken Energy** app you must:
 4. Have obtained an API Key to give access to your Kraken Data (available [here](https://octopus.energy/dashboard/new/accounts/personal-details/api-access))
 
 ## Homey Driver
-There is one driver class called _Metering Devices_.  It uses a simple image of the Octopus Home Mini as its image:
+There is one driver class called _Kraken Devices_.  It uses a simple image of the Octopus Home Mini as its image:
 <p><img src="https://github.com/user-attachments/assets/239c3580-794b-453b-bca6-18cd0c265625" width=50 height=50></p>
 
 All Homey Devices in the App are created and controlled by this driver class.
