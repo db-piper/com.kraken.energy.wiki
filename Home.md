@@ -12,9 +12,7 @@ To use the **Kraken Energy** app you must:
 4. Have obtained an API Key to give access to your Kraken Data (available [here](https://octopus.energy/dashboard/new/accounts/personal-details/api-access))
 
 ## Installation
-Currently this app is only available as a _Test_ release. If you try to search for the app in the Homey App Store, you will not find it. You can install **Kraken Energy** by clicking the link, below:
-
-https://homey.app/en-gb/app/com.kraken.energy/Kraken-Energy/test/
+Currently this app is only available as a _Test_ release. If you try to search for the app in the Homey App Store, you will not find it. You can install **Kraken Energy** [here](https://homey.app/en-gb/app/com.kraken.energy/Kraken-Energy/test/).
 
 ## Homey Driver
 There is one driver class called _Kraken Devices_.  It uses a simple image of the Octopus Home Mini as its icon:
