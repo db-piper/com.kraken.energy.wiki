@@ -7,7 +7,7 @@ Octopus supply their customers through many different products and tariffs. Each
 * Whether the tariff is for consumption of energy (_import_) or generation of energy (_export_)
 * Whether the price is variable or fixed for an extended period (typically a year)
 * Whether the price includes multiple price _registers_ (e.g. different prices for day use or night use)
-* Whether the price changes during the day according to a fixed pattern that reflects likely patterns of demand (Tariff Slots)
+* Whether the price changes during the day according to a fixed pattern that reflects average patterns of demand (Tariff Slots)
 * Whether the price varies every 30 minutes according to market price (Agile tariffs)
 * Whether the tariff supports Smart Devices and automates the cost effective use of these devices (Dispatch Slots via Intelligent Tariffs)
 
