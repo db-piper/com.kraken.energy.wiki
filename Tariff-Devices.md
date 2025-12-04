@@ -34,4 +34,4 @@ Track energy being generated (exported) and revenue being earned.
 
 ### Simple Tariffs
 
-Export Tariffs are normally simple tariffs that adhere to a single price throughout the day. The concept of Tariff Slots is not relevant to this type of tariff. The view of the Tariff Device is simplified as a result.
+Export Tariffs are normally _simple tariffs_ that adhere to a single price throughout the day. The concept of Tariff Slots is not relevant to this type of tariff. The view of the Tariff Device is simplified as a result. It reports usage and expenditure day-by-day rather than slot-by-slot.
