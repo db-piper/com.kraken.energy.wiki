@@ -37,9 +37,9 @@ A Javascript utility called [Luxon](https://moment.github.io/luxon/#/) deals wit
 
 There are several overlapping cycles of time the App has to take into account. Rationalising these has been quite an intellectual challenge - who would have thought it could be so complicated? The App uses the following terminology:
 
-| Version | Installs | Crashes | Crash Types | Comment |
-|:---:|---:|---:|---:|----|
-| 1.0.35 | 10 | 0 | 0 | So far… |
+| Cycle Name | Description |
+|:---|:---|
+| ### Chunk | A period of 30 minutes always starting and ending on a half-hourly boundary (xx:00 or xx:30). The pattern of chunks is imposed by the Smart Meter network in the UK that manages all its data in chunks. This is the heart-beat of the energy management system. In an Agile tariff, a different price is applied to each chunk. |
 
 ### Chunk
 A period of 30 minutes always starting and ending on a half-hourly boundary (xx:00 or xx:30). The pattern of chunks is imposed by the Smart Meter network in the UK that manages all its data in chunks. This is the heart-beat of the energy management system. In an Agile tariff, a different price is applied to each chunk.
