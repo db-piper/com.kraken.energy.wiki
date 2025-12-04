@@ -1,5 +1,5 @@
 ### Table of Contents
-[Home](Home)
+[Getting Started](Home)
 
 [Pairing New Devices](Pairing-New-Devices)
 
