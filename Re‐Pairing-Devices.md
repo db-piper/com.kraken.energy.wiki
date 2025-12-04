@@ -12,6 +12,6 @@ You need to specify both your _Account Reference_ and _API Key_, then press _Log
 
 ## Confirming the Re-Pair is Successful
 
-The best way to confirm that the re-pair has been fully successful is to observe capabilities to see that they data is updated. A good capability to observe is the "Slot Ave. Power" capability on the _Import Tariff_ device (the title may be "Day Ave. Power", depending on your tariff type). The value of this capability changes very frequently. By hovering over (web app), or touching the capability (mobile app), the title will change to the time that has elapsed since the data in the capability was last updated. If that's a minute or two (or even less), then it indicates that the capability is being updated.
+The best way to confirm that the re-pair has been fully successful is to observe capabilities to see that data is being updated. A good capability to observe is the "Slot Ave. Power" capability on the _Import Tariff_ device (the title may be "Day Ave. Power", depending on your tariff type). The value of this capability changes very frequently. By hovering over (web app), or touching the capability (mobile app), the title will change to the time that has elapsed since the data in the capability was last updated. If that's a minute or two (or even less), then it indicates that the capability is being updated.
 
 
