@@ -41,10 +41,10 @@ There are several overlapping cycles of time the App has to take into account. R
 A period of 30 minutes always starting and ending on a half-hourly boundary (xx:00 or xx:30). The pattern of chunks is imposed by the Smart Meter network in the UK that manages all its data in chunks. This is the heart-beat of the energy management system. In an Agile tariff, a different price is applied to each chunk.
 
 ### Dispatch Slot
-A number of contiguous _chunks_ that are charged at a discounted price to facilitate the use of smart devices under the control of an Intelligent Tariff. Dispatches are of variable length and always begin and end at a _chunk_ boundary. The availability of dispatches is based on spot prices in the electricity market, consequently dispatches that are planned even in the very near future may change at short notice.
+A number of contiguous _chunks_ that are charged at a discounted price to facilitate the use of smart devices under the control of an Intelligent Tariff. Dispatch Slots are of variable length and always begin and end at a _chunk_ boundary. The availability of Dispatch Slots is based on spot prices in the electricity market, consequently Dispatch Slots that are planned even in the very near future may change at short notice. Dispatch Slots are unpredictable.
 
 ### Tariff Slot
-A number of contiguous _chunks_ defined by a tariff to support a regular pattern of pricing. For example, Cosy Octopus defines 7 tariff slots per day. Intelligent tariffs define 2 tariff slots in addition to being subjected to _dispatch slots_. Each tariff slot can be of different duration, but the pattern of tariff slots repeats every day. Tariff slots always begin and end at a _chunk_ boundary.
+A number of contiguous _chunks_ defined by a tariff to support a regular pattern of pricing. For example, Cosy Octopus defines 7 tariff slots per day. Intelligent tariffs define 2 tariff slots in addition to being subjected to _dispatch slots_. Each tariff slot can be of different duration, but the pattern of tariff slots repeats every day. Tariff slots always begin and end at a _chunk_ boundary. Tariff slots are predictable.
 
 ### Day
 The basic unit of billing activity, comprising 48 _chunks_ covering 24 hours (except when DST changes). Standing charges are applied once per day.
