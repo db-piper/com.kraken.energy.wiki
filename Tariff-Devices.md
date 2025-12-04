@@ -1,4 +1,4 @@
-# The Tariff Devices
+# Tracking Energy, Power and Charges
 
 The _Tariff Device_ tracks the live consumption data reported by the _Octopus Home Mini_ via _Kraken_. It calculates the _value_ of the energy tracked using pricing data for the _Tariff_. Each Tariff relates to a _Product_. Tariffs and Products are both identified by a unique code.
 
@@ -7,8 +7,9 @@ Octopus supply their customers through many different products and tariffs. Each
 * Whether the tariff is for consumption of energy (_import_) or generation of energy (_export_)
 * Whether the price is variable or fixed for an extended period (typically a year)
 * Whether the price includes multiple price _registers_ (e.g. different prices for day use or night use)
-* Whether the price changes during the day according to a fixed pattern that reflects likely patterns of demand
-* Whether the price varies every 30 minutes according to market price
+* Whether the price changes during the day according to a fixed pattern that reflects likely patterns of demand (Tariff Slots)
+* Whether the price varies every 30 minutes according to market price (Agile tariffs)
+* Whether the tariff supports Smart Devices and automates the cost effective use of these devices (Dispatch Slots via Intelligent Tariffs)
 
 The _Tariff Device_ will change its appearance depending on the type of tariff registered on the account.
 
