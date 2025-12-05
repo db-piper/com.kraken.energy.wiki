@@ -1,5 +1,5 @@
 ### Table of Contents
-[Kraken App](Home)
+[Introduction](Home)
 
 [Complexities of Time](Complexities-of-Time)
 
