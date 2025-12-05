@@ -1,4 +1,6 @@
 ### Table of Contents
+[Home](Home)
+
 [Getting Started](Getting-Started)
 
 [Complexities of Time](Complexities-of-Time)
