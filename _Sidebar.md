@@ -5,7 +5,7 @@
 
 [Pairing New Devices](Pairing-New-Devices)
 
-[Re-Pairing Devices](Re-Pairing-Devices)
+[Re-Pairing Devices](Updating-Device-Pairing)
 
 [Tariff Devices](Tariff-Devices)
 
