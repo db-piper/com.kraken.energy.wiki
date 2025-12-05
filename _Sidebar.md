@@ -1,6 +1,8 @@
 ### Table of Contents
 [Getting Started](Getting-Started)
 
+[Complexities of Time](Complexities-of-Time)
+
 [Pairing New Devices](Pairing-New-Devices)
 
 [Re-Pairing Devices](Re-Pairing-Devices)
